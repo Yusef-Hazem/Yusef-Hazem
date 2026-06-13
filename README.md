@@ -17,20 +17,20 @@ Focused on LLM applications, AI agents, RAG systems, multimodal AI (text, image,
 
 
 
-## What I do
+## 🚀 What I do
 
-🔹 Build AI agents and autonomous workflows  
-🔹 Design and implement RAG systems
-🔹 Develop AI-powered applications and products  
-🔹 Fine-tune and apply large language models  
-🔹 Work on NLP and information extraction pipelines  
-🔹 Design data systems and cloud-based AI solutions  
-🔹 Build dashboards and analytics tools that support decision-making  
-🔹 Learning
+🔹**Build AI agents and autonomous workflows**<br>
+🔹**Design and implement RAG systems**<br>
+🔹**Develop AI-powered applications and products**<br>
+🔹**Fine-tune and apply large language models**<br>
+🔹**Work on NLP and information extraction pipelines**<br>
+🔹**Design data systems and cloud-based AI solutions**<br>
+🔹**Build dashboards and analytics tools that support decision-making**<br>
+🔹**Learning**<br>
 
 ## Technology Stack
 
-### 🧠 AI, LLMs & Knowledge Systems
+**AI, LLMs & Knowledge Systems**
 
 ![LangChain](https://img.shields.io/badge/LangChain-black?style=for-the-badge)
 ![LangGraph](https://img.shields.io/badge/LangGraph-blue?style=for-the-badge)
@@ -43,7 +43,7 @@ Focused on LLM applications, AI agents, RAG systems, multimodal AI (text, image,
 ![SpaCy](https://img.shields.io/badge/SpaCy-09A3D5?style=for-the-badge)
 ![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge)
 
-### 🤖 Machine Learning & Data Systems
+**Machine Learning & Data Systems**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge)
@@ -53,7 +53,7 @@ Focused on LLM applications, AI agents, RAG systems, multimodal AI (text, image,
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge)
 
-### ⚙️ Data Engineering & Backend
+**Data Engineering & Backend**
 
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge)
 ![Kafka](https://img.shields.io/badge/Kafka-black?style=for-the-badge)
@@ -66,7 +66,7 @@ Focused on LLM applications, AI agents, RAG systems, multimodal AI (text, image,
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge)
 
-### 📊 Visualization & BI
+**Visualization & BI**
 
 ![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge)
 ![Tableau](https://img.shields.io/badge/Tableau-1F4E79?style=for-the-badge)
