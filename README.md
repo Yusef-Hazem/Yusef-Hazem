@@ -1,12 +1,15 @@
-# 👋 From Yusef
+<p align="center">
+  <h1>👋 From Yusef</h1>
+</p>
 
-## AI Engineer
-
-Building intelligent systems that understand language, learn from data, and solve real-world problems.
-
+<p align="center">
+  AI Engineer
+  Building intelligent systems that understand language, learn from data, and solve real-world problems.
+</p>
+---
 Focused on LLM applications, AI agents, RAG systems, multimodal AI (text, image, audio), and production-ready AI infrastructure.
 
----
+
 
 ## What I do
 
@@ -19,7 +22,6 @@ Focused on LLM applications, AI agents, RAG systems, multimodal AI (text, image,
 🔹 Build dashboards and analytics tools that support decision-making  
 🔹 Learning
 
----
 
 ## Tech Stack
 
@@ -37,8 +39,6 @@ SpaCy • NLTK
 
 ### Data Visualization & BI
 Power BI • Tableau • Plotly  
-
----
 
 ## 📫 Get in Touch
 
